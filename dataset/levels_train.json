@@ -1,0 +1,3677 @@
+[
+  {
+    "id": "train_0000",
+    "seed": 0,
+    "larghezza": 8,
+    "altezza": 8,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "........",
+      "........",
+      "........",
+      ".TW.....",
+      "#ET.....",
+      "##.W#W..",
+      "####S#.."
+    ]
+  },
+  {
+    "id": "train_0001",
+    "seed": 1,
+    "larghezza": 6,
+    "altezza": 9,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....#",
+      "....#E",
+      "....##",
+      "..W###",
+      "...##.",
+      "..##..",
+      "..#...",
+      "..#..S",
+      "..####"
+    ]
+  },
+  {
+    "id": "train_0002",
+    "seed": 2,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..#..",
+      ".#S#.",
+      ".##..",
+      ".#E..",
+      "..W.."
+    ]
+  },
+  {
+    "id": "train_0003",
+    "seed": 3,
+    "larghezza": 6,
+    "altezza": 9,
+    "num_muri": 4,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...W.W",
+      "..###E",
+      "W###..",
+      "..###.",
+      "...##.",
+      ".S####",
+      "...##W",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0004",
+    "seed": 4,
+    "larghezza": 6,
+    "altezza": 7,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "......",
+      "......",
+      ".....S",
+      "...W##",
+      ".....#",
+      ".WE###"
+    ]
+  },
+  {
+    "id": "train_0005",
+    "seed": 5,
+    "larghezza": 9,
+    "altezza": 7,
+    "num_muri": 4,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..TE#.W#S",
+      "..WT#..#.",
+      "...###.#.",
+      "....##T#.",
+      "....W####",
+      ".......T.",
+      ".......W."
+    ]
+  },
+  {
+    "id": "train_0006",
+    "seed": 6,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......E##",
+      ".......##",
+      "....W..##",
+      "....S####",
+      "....####W"
+    ]
+  },
+  {
+    "id": "train_0007",
+    "seed": 7,
+    "larghezza": 7,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....WS.",
+      "....T##",
+      ".....T#",
+      "......#",
+      "...W#.#",
+      "..WE###"
+    ]
+  },
+  {
+    "id": "train_0008",
+    "seed": 8,
+    "larghezza": 6,
+    "altezza": 7,
+    "num_muri": 6,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".W....",
+      ".S....",
+      "##....",
+      "#WW...",
+      "###W..",
+      "W.##..",
+      "..WE.."
+    ]
+  },
+  {
+    "id": "train_0009",
+    "seed": 9,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 5,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...E####",
+      "...W####",
+      "...WSTW#",
+      "...###T#",
+      "....####",
+      ".....W.#",
+      ".......W",
+      "........",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0010",
+    "seed": 10,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      "....W#W..",
+      "..E.####W",
+      "..#T.#.#.",
+      ".#####.S."
+    ]
+  },
+  {
+    "id": "train_0011",
+    "seed": 11,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 8,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".W......",
+      ".TT.....",
+      "####W...",
+      "####E...",
+      "#.#.#W..",
+      "#W###W..",
+      "#W.W....",
+      "##......",
+      "SW......"
+    ]
+  },
+  {
+    "id": "train_0012",
+    "seed": 12,
+    "larghezza": 8,
+    "altezza": 7,
+    "num_muri": 4,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..W.....",
+      "#W#.....",
+      "###T....",
+      "#.S.....",
+      "#.W.#...",
+      "#TW#E#..",
+      "####T..."
+    ]
+  },
+  {
+    "id": "train_0013",
+    "seed": 13,
+    "larghezza": 7,
+    "altezza": 7,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....WW",
+      "....#S#",
+      "....T##",
+      ".....##",
+      "......#",
+      "......#",
+      "....E##"
+    ]
+  },
+  {
+    "id": "train_0014",
+    "seed": 14,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 0,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "####E",
+      "#####",
+      "##T..",
+      "##..S",
+      "#####",
+      ".....",
+      ".....",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0015",
+    "seed": 15,
+    "larghezza": 6,
+    "altezza": 5,
+    "num_muri": 0,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....S",
+      ".....#",
+      "..E#.#",
+      "...###",
+      "...###"
+    ]
+  },
+  {
+    "id": "train_0016",
+    "seed": 16,
+    "larghezza": 7,
+    "altezza": 8,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#######",
+      "##WT###",
+      "#...W##",
+      "E..W###",
+      ".....S.",
+      ".......",
+      ".......",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0017",
+    "seed": 17,
+    "larghezza": 9,
+    "altezza": 8,
+    "num_muri": 8,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      "...#..W..",
+      "..######W",
+      ".#E#W#W#W",
+      "..#W#S###",
+      "..W..###.",
+      "......W..",
+      "........."
+    ]
+  },
+  {
+    "id": "train_0018",
+    "seed": 18,
+    "larghezza": 6,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..WE#T",
+      "...###",
+      ".W#S##",
+      "...#W#",
+      "...###"
+    ]
+  },
+  {
+    "id": "train_0019",
+    "seed": 19,
+    "larghezza": 10,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#######...",
+      "#..####E..",
+      "##WWWW....",
+      "##T.......",
+      ".S........"
+    ]
+  },
+  {
+    "id": "train_0020",
+    "seed": 20,
+    "larghezza": 10,
+    "altezza": 10,
+    "num_muri": 6,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###.......",
+      "#T##SW....",
+      "#WTW......",
+      "#T........",
+      "##EW......",
+      "W#W.......",
+      "..........",
+      "..........",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "train_0021",
+    "seed": 21,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".W####",
+      ".W#..#",
+      ".W#..#",
+      ".#ET##",
+      ".W#S#W",
+      "......",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0022",
+    "seed": 22,
+    "larghezza": 6,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "...W..",
+      "...E..",
+      "...##W",
+      "....#.",
+      "....#S"
+    ]
+  },
+  {
+    "id": "train_0023",
+    "seed": 23,
+    "larghezza": 7,
+    "altezza": 5,
+    "num_muri": 0,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....T.",
+      "....#ST",
+      "....##.",
+      "...T#T.",
+      "....##E"
+    ]
+  },
+  {
+    "id": "train_0024",
+    "seed": 24,
+    "larghezza": 10,
+    "altezza": 8,
+    "num_muri": 7,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..........",
+      "..........",
+      "...S......",
+      "...#......",
+      ".WT##W.W..",
+      "...W#.###E",
+      "....####..",
+      "....W.WW.."
+    ]
+  },
+  {
+    "id": "train_0025",
+    "seed": 25,
+    "larghezza": 8,
+    "altezza": 5,
+    "num_muri": 1,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......T",
+      "......E#",
+      "......T#",
+      "....####",
+      "...S##TW"
+    ]
+  },
+  {
+    "id": "train_0026",
+    "seed": 26,
+    "larghezza": 10,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###W......",
+      "####......",
+      "#..#......",
+      "##.S......",
+      "##EW......",
+      "###W......"
+    ]
+  },
+  {
+    "id": "train_0027",
+    "seed": 27,
+    "larghezza": 10,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...W#EW###",
+      ".....##S##",
+      "....W#####",
+      ".....#####",
+      "......#W#.",
+      "........W.",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "train_0028",
+    "seed": 28,
+    "larghezza": 5,
+    "altezza": 10,
+    "num_muri": 4,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".E...",
+      "###..",
+      ".##..",
+      ".W##W",
+      ".T###",
+      ".W#T#",
+      "...T#",
+      "...WS"
+    ]
+  },
+  {
+    "id": "train_0029",
+    "seed": 29,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...#S####",
+      "....#..##",
+      "....W...#",
+      ".......##",
+      "......E#W"
+    ]
+  },
+  {
+    "id": "train_0030",
+    "seed": 30,
+    "larghezza": 9,
+    "altezza": 7,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......W.",
+      "....###T.",
+      "...T#W#E#",
+      "....##.#W",
+      ".....S...",
+      ".........",
+      "........."
+    ]
+  },
+  {
+    "id": "train_0031",
+    "seed": 31,
+    "larghezza": 5,
+    "altezza": 8,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "W###.",
+      ".####",
+      "T#WS.",
+      "#E#..",
+      ".TW..",
+      ".....",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0032",
+    "seed": 32,
+    "larghezza": 5,
+    "altezza": 6,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#W...",
+      "E#...",
+      "T#...",
+      ".#...",
+      "W##W.",
+      ".WS.."
+    ]
+  },
+  {
+    "id": "train_0033",
+    "seed": 33,
+    "larghezza": 9,
+    "altezza": 6,
+    "num_muri": 5,
+    "num_trappole": 6,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....WWTT.",
+      "....#####",
+      "..#T##TS.",
+      "TW###.W..",
+      "ET#W.....",
+      "###......"
+    ]
+  },
+  {
+    "id": "train_0034",
+    "seed": 34,
+    "larghezza": 9,
+    "altezza": 7,
+    "num_muri": 5,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "T##S#....",
+      "##T#W....",
+      "#W.W.....",
+      "#W.......",
+      "#........",
+      "E........",
+      "W........"
+    ]
+  },
+  {
+    "id": "train_0035",
+    "seed": 35,
+    "larghezza": 9,
+    "altezza": 7,
+    "num_muri": 0,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".........",
+      "T........",
+      "E#.......",
+      "#T...T...",
+      "#T.####..",
+      "#####S..."
+    ]
+  },
+  {
+    "id": "train_0036",
+    "seed": 36,
+    "larghezza": 7,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".WE####",
+      "..W..##",
+      ".....WS",
+      ".......",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0037",
+    "seed": 37,
+    "larghezza": 10,
+    "altezza": 9,
+    "num_muri": 5,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "......WW..",
+      "....####.W",
+      "..E##.####",
+      "...WW..##S"
+    ]
+  },
+  {
+    "id": "train_0038",
+    "seed": 38,
+    "larghezza": 10,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".TW.......",
+      "#S#.......",
+      "##W.......",
+      "#.........",
+      "#.........",
+      "###.W.WW..",
+      ".######ET.",
+      "..#.###T.."
+    ]
+  },
+  {
+    "id": "train_0039",
+    "seed": 39,
+    "larghezza": 6,
+    "altezza": 7,
+    "num_muri": 0,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#####.",
+      "S..##.",
+      "..####",
+      "...E#.",
+      "......",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0040",
+    "seed": 40,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 5,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "........",
+      "........",
+      "........",
+      "W...WEW.",
+      "S#...#T.",
+      ".#..W###",
+      "T##W.T##",
+      ".#######"
+    ]
+  },
+  {
+    "id": "train_0041",
+    "seed": 41,
+    "larghezza": 8,
+    "altezza": 7,
+    "num_muri": 5,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "W.......",
+      "#.W.....",
+      "##S#W...",
+      "#W#ET...",
+      "#..#W...",
+      "####T..."
+    ]
+  },
+  {
+    "id": "train_0042",
+    "seed": 42,
+    "larghezza": 10,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....#..#..",
+      "...WST#EW.",
+      "....#T.#..",
+      "...T####..",
+      "....#####W"
+    ]
+  },
+  {
+    "id": "train_0043",
+    "seed": 43,
+    "larghezza": 5,
+    "altezza": 7,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "T####",
+      "##..#",
+      "#..W#",
+      "#S.#E",
+      "....#",
+      "....W",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0044",
+    "seed": 44,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..T###W.",
+      ".#####..",
+      ".S##.#.#",
+      "..#.####",
+      "..W..###",
+      ".....###",
+      ".....E##",
+      "........",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0045",
+    "seed": 45,
+    "larghezza": 7,
+    "altezza": 8,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      "W#S....",
+      "##W....",
+      "##.....",
+      "####...",
+      "##E##W.",
+      "####...",
+      "####..."
+    ]
+  },
+  {
+    "id": "train_0046",
+    "seed": 46,
+    "larghezza": 5,
+    "altezza": 8,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "E##..",
+      ".###.",
+      "..##.",
+      ".###S",
+      ".W##.",
+      ".....",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0047",
+    "seed": 47,
+    "larghezza": 7,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "E......",
+      "#......",
+      "##W.T..",
+      "##W#S#.",
+      ".####.."
+    ]
+  },
+  {
+    "id": "train_0048",
+    "seed": 48,
+    "larghezza": 9,
+    "altezza": 7,
+    "num_muri": 6,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".........",
+      "......WEW",
+      ".....W##W",
+      "....###W#",
+      "....####S",
+      "....W###T"
+    ]
+  },
+  {
+    "id": "train_0049",
+    "seed": 49,
+    "larghezza": 5,
+    "altezza": 7,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".####",
+      ".W###",
+      "S##.#",
+      "W..#E",
+      "....#",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0050",
+    "seed": 50,
+    "larghezza": 8,
+    "altezza": 7,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "..WE....",
+      "...###..",
+      "....W##.",
+      "...T..#.",
+      "..WS#.#.",
+      "...####."
+    ]
+  },
+  {
+    "id": "train_0051",
+    "seed": 51,
+    "larghezza": 6,
+    "altezza": 9,
+    "num_muri": 5,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      ".W....",
+      ".#....",
+      "#S#W..",
+      "####..",
+      "W#####",
+      "..W#.#",
+      "..####",
+      ".WE#.."
+    ]
+  },
+  {
+    "id": "train_0052",
+    "seed": 52,
+    "larghezza": 7,
+    "altezza": 5,
+    "num_muri": 0,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "T#E....",
+      "###....",
+      "##.....",
+      "####S..",
+      ".###T.."
+    ]
+  },
+  {
+    "id": "train_0053",
+    "seed": 53,
+    "larghezza": 9,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "W#E#.....",
+      "..###....",
+      "....##...",
+      "....W#.W.",
+      ".....####",
+      "....T###S"
+    ]
+  },
+  {
+    "id": "train_0054",
+    "seed": 54,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 4,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "WW....",
+      "E##...",
+      ".T#W..",
+      "TT##..",
+      "###...",
+      "##W...",
+      "##S..."
+    ]
+  },
+  {
+    "id": "train_0055",
+    "seed": 55,
+    "larghezza": 5,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..S#W",
+      "..W##",
+      "....#",
+      "...E#",
+      "....W",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0056",
+    "seed": 56,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..W......",
+      "..EW...#W",
+      "..#TW#T#S",
+      "..####T#.",
+      "...#T###."
+    ]
+  },
+  {
+    "id": "train_0057",
+    "seed": 57,
+    "larghezza": 5,
+    "altezza": 7,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..###",
+      "###T#",
+      "E####",
+      "#..SW",
+      "W....",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0058",
+    "seed": 58,
+    "larghezza": 9,
+    "altezza": 6,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...S.....",
+      "W###T....",
+      "##T#W....",
+      "#W.W.....",
+      "##E......",
+      ".#......."
+    ]
+  },
+  {
+    "id": "train_0059",
+    "seed": 59,
+    "larghezza": 6,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#####.",
+      "S##.#.",
+      "##.##W",
+      ".WE##.",
+      "..W#.."
+    ]
+  },
+  {
+    "id": "train_0060",
+    "seed": 60,
+    "larghezza": 7,
+    "altezza": 7,
+    "num_muri": 5,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...#W..",
+      "..S##..",
+      "..W###.",
+      "....#W.",
+      "...###.",
+      "...WT#.",
+      "....WE."
+    ]
+  },
+  {
+    "id": "train_0061",
+    "seed": 61,
+    "larghezza": 8,
+    "altezza": 6,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "......EW",
+      ".#W.W##.",
+      "TS#.##..",
+      "WT#.#...",
+      "..###..."
+    ]
+  },
+  {
+    "id": "train_0062",
+    "seed": 62,
+    "larghezza": 9,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".#S......",
+      "W#.......",
+      ".#W......",
+      "##.......",
+      "##W......",
+      "#E......."
+    ]
+  },
+  {
+    "id": "train_0063",
+    "seed": 63,
+    "larghezza": 8,
+    "altezza": 8,
+    "num_muri": 1,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......E.",
+      ".....###",
+      ".....W##",
+      ".......#",
+      "......##",
+      ".....##T",
+      "....###.",
+      "...TS#.."
+    ]
+  },
+  {
+    "id": "train_0064",
+    "seed": 64,
+    "larghezza": 8,
+    "altezza": 5,
+    "num_muri": 7,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".WT#####",
+      "..W##W##",
+      "...#WW##",
+      "..#E#..#",
+      "...TWWS#"
+    ]
+  },
+  {
+    "id": "train_0065",
+    "seed": 65,
+    "larghezza": 8,
+    "altezza": 7,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......#E",
+      "......##",
+      "....####",
+      "...S####",
+      "....####",
+      "....W...",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0066",
+    "seed": 66,
+    "larghezza": 5,
+    "altezza": 7,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "WTETW",
+      ".###.",
+      "###..",
+      "###..",
+      "##...",
+      "#W...",
+      "#SW.."
+    ]
+  },
+  {
+    "id": "train_0067",
+    "seed": 67,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..###",
+      "..###",
+      ".E##S",
+      "...W#",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0068",
+    "seed": 68,
+    "larghezza": 10,
+    "altezza": 8,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..#S####..",
+      "..W#.WT##.",
+      ".......###",
+      "........##",
+      "........W#",
+      ".........#",
+      "....W#####",
+      "....#E#..#"
+    ]
+  },
+  {
+    "id": "train_0069",
+    "seed": 69,
+    "larghezza": 10,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".#S#######",
+      "..T.T##WW#",
+      "..W.W....E",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "train_0070",
+    "seed": 70,
+    "larghezza": 5,
+    "altezza": 7,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      "#E.W.",
+      "#W.SW",
+      "####.",
+      "###..",
+      "###TW"
+    ]
+  },
+  {
+    "id": "train_0071",
+    "seed": 71,
+    "larghezza": 7,
+    "altezza": 9,
+    "num_muri": 6,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      ".W#W...",
+      "WTST...",
+      ".##....",
+      "W#.....",
+      ".##W...",
+      "W###...",
+      "..#E#..",
+      "...#..."
+    ]
+  },
+  {
+    "id": "train_0072",
+    "seed": 72,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 3,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      "..W.T",
+      ".T###",
+      "###T#",
+      "#####",
+      "S.###",
+      "W.E.W"
+    ]
+  },
+  {
+    "id": "train_0073",
+    "seed": 73,
+    "larghezza": 7,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###E...",
+      "###W...",
+      "#TW....",
+      "####...",
+      "..#SW.."
+    ]
+  },
+  {
+    "id": "train_0074",
+    "seed": 74,
+    "larghezza": 9,
+    "altezza": 9,
+    "num_muri": 6,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "W#####W..",
+      "#####STW.",
+      "##..TT...",
+      "ET...W...",
+      "#W.......",
+      "W........",
+      ".........",
+      ".........",
+      "........."
+    ]
+  },
+  {
+    "id": "train_0075",
+    "seed": 75,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 5,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....T##S",
+      "...###.W",
+      "W.###...",
+      "###T....",
+      "#.W.....",
+      "##......",
+      "#EW.....",
+      "TW......",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0076",
+    "seed": 76,
+    "larghezza": 7,
+    "altezza": 8,
+    "num_muri": 2,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".WW....",
+      "###..#.",
+      "#T####E",
+      "######.",
+      ".S.T...",
+      ".......",
+      ".......",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0077",
+    "seed": 77,
+    "larghezza": 7,
+    "altezza": 7,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".####..",
+      ".SW#...",
+      "..W##..",
+      "..WT##.",
+      "....TE#",
+      ".....#.",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0078",
+    "seed": 78,
+    "larghezza": 6,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "......",
+      "..WW#S",
+      "WE###.",
+      "..###T"
+    ]
+  },
+  {
+    "id": "train_0079",
+    "seed": 79,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "....#.",
+      "..W#S#",
+      "....##",
+      "....##",
+      ".....#",
+      "...E##",
+      ".W####"
+    ]
+  },
+  {
+    "id": "train_0080",
+    "seed": 80,
+    "larghezza": 7,
+    "altezza": 8,
+    "num_muri": 6,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      ".....E.",
+      "....###",
+      "....WW#",
+      "..W#.T#",
+      ".WS####",
+      "..W####",
+      "..####W"
+    ]
+  },
+  {
+    "id": "train_0081",
+    "seed": 81,
+    "larghezza": 9,
+    "altezza": 8,
+    "num_muri": 1,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "...T.....",
+      "..####..W",
+      "..#####.S",
+      "..##E####"
+    ]
+  },
+  {
+    "id": "train_0082",
+    "seed": 82,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#####W",
+      "E.###.",
+      ".#S##.",
+      "W####W",
+      ".W#W..",
+      "......",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0083",
+    "seed": 83,
+    "larghezza": 8,
+    "altezza": 8,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".#ETW...",
+      "..##....",
+      "...#....",
+      "..##....",
+      "WT##....",
+      ".##W....",
+      "..S.....",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0084",
+    "seed": 84,
+    "larghezza": 10,
+    "altezza": 7,
+    "num_muri": 4,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......S##",
+      "........W#",
+      ".....WT###",
+      "....WE##T.",
+      ".....W#T..",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "train_0085",
+    "seed": 85,
+    "larghezza": 6,
+    "altezza": 10,
+    "num_muri": 8,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "S.WW..",
+      "#####W",
+      "TW.###",
+      "W...##",
+      "....##",
+      "...T##",
+      ".W#E##",
+      "..WTW.",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0086",
+    "seed": 86,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 1,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "T.#W.",
+      "S####",
+      "#.#.#",
+      "....#",
+      "...##",
+      "..E##",
+      "...T.",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0087",
+    "seed": 87,
+    "larghezza": 6,
+    "altezza": 10,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....W.",
+      "...#S.",
+      ".####.",
+      "W###W.",
+      "###...",
+      "##....",
+      "#E....",
+      "T.....",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0088",
+    "seed": 88,
+    "larghezza": 8,
+    "altezza": 6,
+    "num_muri": 6,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...WE##W",
+      ".....#..",
+      ".....#..",
+      "...###T.",
+      "..##WTW.",
+      ".WSW...."
+    ]
+  },
+  {
+    "id": "train_0089",
+    "seed": 89,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 2,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".###T",
+      ".#T##",
+      ".#SW#",
+      "..#W#",
+      "..###",
+      "...#.",
+      "..#E#",
+      "...#.",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0090",
+    "seed": 90,
+    "larghezza": 6,
+    "altezza": 10,
+    "num_muri": 5,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "......",
+      "......",
+      "......",
+      "......",
+      "......",
+      "..W..W",
+      ".W####",
+      ".E#TW#",
+      ".W#S##"
+    ]
+  },
+  {
+    "id": "train_0091",
+    "seed": 91,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      "..SWW",
+      "..###",
+      "....#",
+      "....#",
+      "...##",
+      "..E#."
+    ]
+  },
+  {
+    "id": "train_0092",
+    "seed": 92,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 6,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....W###",
+      "....S###",
+      ".......#",
+      "...#W..#",
+      "..#E#.##",
+      "..T##.##",
+      "..W#####",
+      "....#WWW",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0093",
+    "seed": 93,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "...W....",
+      "..T###..",
+      "..##T##.",
+      ".W#####.",
+      "..##.###",
+      "..S.W###",
+      "......E.",
+      "......W."
+    ]
+  },
+  {
+    "id": "train_0094",
+    "seed": 94,
+    "larghezza": 9,
+    "altezza": 6,
+    "num_muri": 4,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....W...",
+      ".....###.",
+      "....S####",
+      "......WW#",
+      "........E",
+      "........W"
+    ]
+  },
+  {
+    "id": "train_0095",
+    "seed": 95,
+    "larghezza": 9,
+    "altezza": 9,
+    "num_muri": 6,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....T####",
+      "...###.##",
+      "...###..#",
+      "..T##W..E",
+      "WT##.....",
+      ".W#......",
+      "..#......",
+      "W#S#W....",
+      "..TW....."
+    ]
+  },
+  {
+    "id": "train_0096",
+    "seed": 96,
+    "larghezza": 7,
+    "altezza": 7,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#S.....",
+      "#..W...",
+      "#.###..",
+      "###.##.",
+      "..W.TE#",
+      ".....#W",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0097",
+    "seed": 97,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 7,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".WS##W",
+      "...#W.",
+      ".W###.",
+      "...###",
+      "..WW##",
+      "..E#.#",
+      ".T####",
+      ".WT#.#"
+    ]
+  },
+  {
+    "id": "train_0098",
+    "seed": 98,
+    "larghezza": 7,
+    "altezza": 9,
+    "num_muri": 6,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      ".EW....",
+      "##.....",
+      "#W.....",
+      "#W.....",
+      "###W...",
+      "#.S....",
+      "W.W....",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0099",
+    "seed": 99,
+    "larghezza": 8,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "E.......",
+      "#.......",
+      "#TSW....",
+      "#.#W....",
+      "#W#.....",
+      "###W....",
+      "WT......"
+    ]
+  },
+  {
+    "id": "train_0100",
+    "seed": 100,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "W#####",
+      ".#W.SW",
+      "##W.W.",
+      "##....",
+      "#.....",
+      "E.....",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0101",
+    "seed": 101,
+    "larghezza": 9,
+    "altezza": 6,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......###",
+      ".....W###",
+      ".....##W#",
+      "...W#STW#",
+      ".....T.##",
+      ".......E#"
+    ]
+  },
+  {
+    "id": "train_0102",
+    "seed": 102,
+    "larghezza": 6,
+    "altezza": 10,
+    "num_muri": 1,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "W.....",
+      "#.S...",
+      "###.E.",
+      "#.###.",
+      "#####.",
+      "###T..",
+      "......",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0103",
+    "seed": 103,
+    "larghezza": 10,
+    "altezza": 8,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..........",
+      ".S#T......",
+      ".W##T.....",
+      "..W##.....",
+      "...W#.....",
+      "....#.....",
+      "...###.#..",
+      "....###E#."
+    ]
+  },
+  {
+    "id": "train_0104",
+    "seed": 104,
+    "larghezza": 5,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "####.",
+      "###TT",
+      "####E",
+      "#STWT",
+      "#....",
+      "W...."
+    ]
+  },
+  {
+    "id": "train_0105",
+    "seed": 105,
+    "larghezza": 9,
+    "altezza": 7,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      "..#......",
+      "S###.....",
+      "W.##.....",
+      "...##....",
+      "....#....",
+      "...E##..."
+    ]
+  },
+  {
+    "id": "train_0106",
+    "seed": 106,
+    "larghezza": 10,
+    "altezza": 8,
+    "num_muri": 7,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..........",
+      "..........",
+      "..........",
+      "......T#..",
+      "....W###TW",
+      "..WE####W.",
+      ".....TT##W",
+      ".....W.#SW"
+    ]
+  },
+  {
+    "id": "train_0107",
+    "seed": 107,
+    "larghezza": 6,
+    "altezza": 9,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "......",
+      "......",
+      "......",
+      ".E....",
+      "##TWWW",
+      "##W.#S",
+      "###T##",
+      "######"
+    ]
+  },
+  {
+    "id": "train_0108",
+    "seed": 108,
+    "larghezza": 6,
+    "altezza": 10,
+    "num_muri": 4,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "......",
+      "...W#.",
+      "...#E#",
+      "W...##",
+      "#....#",
+      "S#..W#",
+      "###.##",
+      ".W#.#.",
+      "..####"
+    ]
+  },
+  {
+    "id": "train_0109",
+    "seed": 109,
+    "larghezza": 7,
+    "altezza": 6,
+    "num_muri": 7,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...W.W.",
+      "...###W",
+      "...#.#.",
+      "..W#.#W",
+      "...SW#E",
+      "......W"
+    ]
+  },
+  {
+    "id": "train_0110",
+    "seed": 110,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 10,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "W.......",
+      "EW......",
+      "#W......",
+      "#.W.....",
+      "#W#..W..",
+      "####.T..",
+      "WW####S.",
+      "...W.#W."
+    ]
+  },
+  {
+    "id": "train_0111",
+    "seed": 111,
+    "larghezza": 6,
+    "altezza": 7,
+    "num_muri": 2,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "......",
+      "....WW",
+      "....ET",
+      "...T##",
+      ".S#.##",
+      ".#####"
+    ]
+  },
+  {
+    "id": "train_0112",
+    "seed": 112,
+    "larghezza": 8,
+    "altezza": 10,
+    "num_muri": 6,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "...#W...",
+      ".####W..",
+      "##T##...",
+      "E.WT##..",
+      "...W####",
+      ".....T#S",
+      "......W#",
+      ".......W",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0113",
+    "seed": 113,
+    "larghezza": 5,
+    "altezza": 10,
+    "num_muri": 5,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "##S..",
+      "#....",
+      "##W..",
+      "#....",
+      "##W..",
+      "W###W",
+      "..T##",
+      "...T#",
+      "..W#E",
+      "....#"
+    ]
+  },
+  {
+    "id": "train_0114",
+    "seed": 114,
+    "larghezza": 6,
+    "altezza": 9,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#.....",
+      "E#....",
+      "#.....",
+      "###...",
+      "..#...",
+      "..##SW",
+      "....W.",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0115",
+    "seed": 115,
+    "larghezza": 7,
+    "altezza": 6,
+    "num_muri": 4,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......E",
+      ".....W#",
+      ".#..TT#",
+      "#####W#",
+      "ST.####",
+      "#...W#W"
+    ]
+  },
+  {
+    "id": "train_0116",
+    "seed": 116,
+    "larghezza": 10,
+    "altezza": 9,
+    "num_muri": 7,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "W.W#S#....",
+      "######T...",
+      "#..###....",
+      "##W##.....",
+      "W####.....",
+      "..WTE#....",
+      "...WW.....",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "train_0117",
+    "seed": 117,
+    "larghezza": 6,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "......",
+      "....#.",
+      ".ST##E",
+      ".####W",
+      ".W#..."
+    ]
+  },
+  {
+    "id": "train_0118",
+    "seed": 118,
+    "larghezza": 10,
+    "altezza": 10,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "##E.......",
+      "#..#S.....",
+      "####......",
+      ".###W.....",
+      ".W#W......",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "train_0119",
+    "seed": 119,
+    "larghezza": 7,
+    "altezza": 6,
+    "num_muri": 1,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      "E......",
+      "#......",
+      "##...#W",
+      "##T.##S",
+      ".####T."
+    ]
+  },
+  {
+    "id": "train_0120",
+    "seed": 120,
+    "larghezza": 9,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....T#S#",
+      ".....###W",
+      "....####.",
+      "....#.#W.",
+      "....##...",
+      "...##E#.."
+    ]
+  },
+  {
+    "id": "train_0121",
+    "seed": 121,
+    "larghezza": 5,
+    "altezza": 6,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#E##W",
+      ".###T",
+      "...##",
+      "...W#",
+      ".W###",
+      "..WS."
+    ]
+  },
+  {
+    "id": "train_0122",
+    "seed": 122,
+    "larghezza": 9,
+    "altezza": 6,
+    "num_muri": 7,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....S##..",
+      "..W.W###W",
+      "..E##W##T",
+      "..W.####.",
+      "......#W.",
+      "......W.."
+    ]
+  },
+  {
+    "id": "train_0123",
+    "seed": 123,
+    "larghezza": 5,
+    "altezza": 7,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      "...WW",
+      "...TS",
+      "W.###",
+      "E###."
+    ]
+  },
+  {
+    "id": "train_0124",
+    "seed": 124,
+    "larghezza": 7,
+    "altezza": 9,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#S.....",
+      "#......",
+      "##W....",
+      "###W...",
+      "###ET..",
+      "..##...",
+      "..W....",
+      ".......",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0125",
+    "seed": 125,
+    "larghezza": 6,
+    "altezza": 6,
+    "num_muri": 1,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "W...#.",
+      "#E.TST",
+      "#.T##.",
+      "####..",
+      "###..."
+    ]
+  },
+  {
+    "id": "train_0126",
+    "seed": 126,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..####.W.",
+      ".T####WS.",
+      ".##.W###.",
+      "#ET......",
+      ".#......."
+    ]
+  },
+  {
+    "id": "train_0127",
+    "seed": 127,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".####",
+      "W###S",
+      "##WW.",
+      "#TW..",
+      "#....",
+      "##E..",
+      ".....",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0128",
+    "seed": 128,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..W###",
+      ".WW#W#",
+      ".#S#.#",
+      "..#..#",
+      "...E##",
+      "...W..",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0129",
+    "seed": 129,
+    "larghezza": 9,
+    "altezza": 9,
+    "num_muri": 3,
+    "num_trappole": 5,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....TTE#W",
+      "...####W.",
+      "..T##....",
+      ".W##T....",
+      ".###.....",
+      ".##......",
+      "S##......",
+      ".T.......",
+      "........."
+    ]
+  },
+  {
+    "id": "train_0130",
+    "seed": 130,
+    "larghezza": 9,
+    "altezza": 8,
+    "num_muri": 8,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..EW.....",
+      "..##W....",
+      "..W##W...",
+      "...W#....",
+      "...W##...",
+      ".....##..",
+      "....W###.",
+      "......#SW"
+    ]
+  },
+  {
+    "id": "train_0131",
+    "seed": 131,
+    "larghezza": 7,
+    "altezza": 7,
+    "num_muri": 1,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###....",
+      "#T##...",
+      "E#.S...",
+      "#W.....",
+      ".......",
+      ".......",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0132",
+    "seed": 132,
+    "larghezza": 8,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###.....",
+      "S##.....",
+      ".##.....",
+      ".#W.....",
+      "##W.....",
+      "E......."
+    ]
+  },
+  {
+    "id": "train_0133",
+    "seed": 133,
+    "larghezza": 8,
+    "altezza": 7,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..#EW...",
+      ".W#.....",
+      "..###...",
+      "....#T..",
+      "...#####",
+      "....##.#",
+      "....WS##"
+    ]
+  },
+  {
+    "id": "train_0134",
+    "seed": 134,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 0,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..S##...",
+      "....##..",
+      "....###.",
+      ".....###",
+      ".......#",
+      "......E#",
+      "........",
+      "........",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0135",
+    "seed": 135,
+    "larghezza": 10,
+    "altezza": 7,
+    "num_muri": 7,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "######T#..",
+      "##W#T####W",
+      "##E.W.#S#.",
+      "WW....WT..",
+      ".......W..",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "train_0136",
+    "seed": 136,
+    "larghezza": 9,
+    "altezza": 8,
+    "num_muri": 8,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..E####W.",
+      "....##...",
+      "...W##W..",
+      "...W##...",
+      ".WT.#W...",
+      ".#####W..",
+      "S.#.TW...",
+      "####....."
+    ]
+  },
+  {
+    "id": "train_0137",
+    "seed": 137,
+    "larghezza": 5,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".E##W",
+      "..T#.",
+      "...##",
+      "....#",
+      "...S#",
+      "...W#"
+    ]
+  },
+  {
+    "id": "train_0138",
+    "seed": 138,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      ".W....",
+      ".#....",
+      "#E#W..",
+      ".###..",
+      ".ST##.",
+      "####..",
+      "W###.."
+    ]
+  },
+  {
+    "id": "train_0139",
+    "seed": 139,
+    "larghezza": 5,
+    "altezza": 10,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".W###",
+      "###T#",
+      "##.##",
+      "EW##T",
+      "...#S",
+      "...W.",
+      ".....",
+      ".....",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0140",
+    "seed": 140,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "##E..",
+      "#WW..",
+      "#W...",
+      "##...",
+      "S...."
+    ]
+  },
+  {
+    "id": "train_0141",
+    "seed": 141,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......E##",
+      "......WW#",
+      "....W..##",
+      "....###.#",
+      "....SW###"
+    ]
+  },
+  {
+    "id": "train_0142",
+    "seed": 142,
+    "larghezza": 9,
+    "altezza": 10,
+    "num_muri": 7,
+    "num_trappole": 5,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "W........",
+      "STW......",
+      "#........",
+      "#W.......",
+      "#T.......",
+      "##TW.....",
+      ".#.#T....",
+      ".####W...",
+      "WT###W...",
+      "E#####..."
+    ]
+  },
+  {
+    "id": "train_0143",
+    "seed": 143,
+    "larghezza": 6,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "W#....",
+      "#S#...",
+      "##W...",
+      "####..",
+      "W#TEW."
+    ]
+  },
+  {
+    "id": "train_0144",
+    "seed": 144,
+    "larghezza": 8,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..###W..",
+      "WS####..",
+      "....###.",
+      "...W##..",
+      "....EW.."
+    ]
+  },
+  {
+    "id": "train_0145",
+    "seed": 145,
+    "larghezza": 8,
+    "altezza": 9,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...####S",
+      "..###...",
+      "...##...",
+      "...#E#W.",
+      "....TW..",
+      "....W...",
+      "........",
+      "........",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0146",
+    "seed": 146,
+    "larghezza": 6,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "S#....",
+      ".##...",
+      ".W##..",
+      "..T##W",
+      "..W##E",
+      ".....#"
+    ]
+  },
+  {
+    "id": "train_0147",
+    "seed": 147,
+    "larghezza": 9,
+    "altezza": 10,
+    "num_muri": 5,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      "....TWW..",
+      "...WE###.",
+      "....#T###",
+      "......T.#",
+      ".......##",
+      "......W##",
+      "......S#W",
+      ".........",
+      "........."
+    ]
+  },
+  {
+    "id": "train_0148",
+    "seed": 148,
+    "larghezza": 8,
+    "altezza": 10,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "........",
+      "........",
+      "........",
+      "........",
+      ".....#S.",
+      ".....#..",
+      "...WT#..",
+      ".WWT##..",
+      "#E####W."
+    ]
+  },
+  {
+    "id": "train_0149",
+    "seed": 149,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...W.",
+      "..#SW",
+      "..W#.",
+      "W###T",
+      "E###."
+    ]
+  },
+  {
+    "id": "train_0150",
+    "seed": 150,
+    "larghezza": 7,
+    "altezza": 8,
+    "num_muri": 2,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      ".W.....",
+      "###....",
+      "#TEW...",
+      "###....",
+      "##.....",
+      ".##....",
+      "T#ST..."
+    ]
+  },
+  {
+    "id": "train_0151",
+    "seed": 151,
+    "larghezza": 10,
+    "altezza": 8,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###.......",
+      "##E#......",
+      "#.#.......",
+      "####......",
+      "TWT##S....",
+      "...#WW....",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "train_0152",
+    "seed": 152,
+    "larghezza": 8,
+    "altezza": 10,
+    "num_muri": 2,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..######",
+      "WT##T.##",
+      "..ETW###",
+      "......S#",
+      "........",
+      "........",
+      "........",
+      "........",
+      "........",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0153",
+    "seed": 153,
+    "larghezza": 8,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      ".E......",
+      "W#......",
+      "W###S...",
+      "####...."
+    ]
+  },
+  {
+    "id": "train_0154",
+    "seed": 154,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".W.##S",
+      ".#####",
+      "##T.W.",
+      "##....",
+      "#E#W..",
+      "#W....",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0155",
+    "seed": 155,
+    "larghezza": 9,
+    "altezza": 9,
+    "num_muri": 1,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".W#......",
+      ".#E#.....",
+      "..##.....",
+      "..###....",
+      "..#T#.#..",
+      "..##S###.",
+      "..##TT#..",
+      "...#####."
+    ]
+  },
+  {
+    "id": "train_0156",
+    "seed": 156,
+    "larghezza": 8,
+    "altezza": 8,
+    "num_muri": 6,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "....W#..",
+      "....TS#W",
+      "....W#W.",
+      "....##WT",
+      ".....###",
+      "....TWT#",
+      "...#E###"
+    ]
+  },
+  {
+    "id": "train_0157",
+    "seed": 157,
+    "larghezza": 9,
+    "altezza": 8,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..W###W..",
+      ".WT#W#...",
+      ".###.S...",
+      "##.......",
+      "E#.......",
+      "#........",
+      ".........",
+      "........."
+    ]
+  },
+  {
+    "id": "train_0158",
+    "seed": 158,
+    "larghezza": 10,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#SW#E.....",
+      "#..#......",
+      "#.###.....",
+      "#.##......",
+      "#W#W......",
+      "###......."
+    ]
+  },
+  {
+    "id": "train_0159",
+    "seed": 159,
+    "larghezza": 8,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "S#.T####",
+      "#####.##",
+      "#..#W.W#",
+      "......#E",
+      ".......T",
+      ".......W"
+    ]
+  },
+  {
+    "id": "train_0160",
+    "seed": 160,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      "..#..",
+      "###S.",
+      "##WW.",
+      "###..",
+      "####.",
+      "W.#ET",
+      "...T.",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0161",
+    "seed": 161,
+    "larghezza": 9,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...###...",
+      "..S#W##..",
+      "....W###.",
+      "......T##",
+      "........#",
+      "........E"
+    ]
+  },
+  {
+    "id": "train_0162",
+    "seed": 162,
+    "larghezza": 5,
+    "altezza": 10,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      "#....",
+      "ETW.T",
+      "#####",
+      "#.###",
+      "W..##",
+      "....#",
+      ".SW.#",
+      "#####"
+    ]
+  },
+  {
+    "id": "train_0163",
+    "seed": 163,
+    "larghezza": 9,
+    "altezza": 9,
+    "num_muri": 0,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###......",
+      "####.....",
+      "###......",
+      "###E.....",
+      "#.T......",
+      "#T.......",
+      "##T......",
+      "T#S......",
+      "........."
+    ]
+  },
+  {
+    "id": "train_0164",
+    "seed": 164,
+    "larghezza": 5,
+    "altezza": 10,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      ".....",
+      ".....",
+      "W....",
+      "E#W#.",
+      "##S##",
+      "#####",
+      "T####"
+    ]
+  },
+  {
+    "id": "train_0165",
+    "seed": 165,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..#S.",
+      "####W",
+      "###..",
+      "#.WW.",
+      "##ET."
+    ]
+  },
+  {
+    "id": "train_0166",
+    "seed": 166,
+    "larghezza": 6,
+    "altezza": 10,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "......",
+      "......",
+      "..W...",
+      "###...",
+      "#W##..",
+      "#.#S#W",
+      "##.#..",
+      "##....",
+      "###E.."
+    ]
+  },
+  {
+    "id": "train_0167",
+    "seed": 167,
+    "larghezza": 6,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "..T.W.",
+      "E####.",
+      "..##S#",
+      ".W###."
+    ]
+  },
+  {
+    "id": "train_0168",
+    "seed": 168,
+    "larghezza": 10,
+    "altezza": 5,
+    "num_muri": 7,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "W####EW...",
+      "###WW.....",
+      ".###.W....",
+      "..##.S....",
+      "..W###TW.."
+    ]
+  },
+  {
+    "id": "train_0169",
+    "seed": 169,
+    "larghezza": 7,
+    "altezza": 9,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....###",
+      "..W##T#",
+      ".W###.#",
+      "..WS..#",
+      "......E",
+      ".......",
+      ".......",
+      ".......",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0170",
+    "seed": 170,
+    "larghezza": 7,
+    "altezza": 9,
+    "num_muri": 8,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...W...",
+      "...E...",
+      "..W#...",
+      "WT##W..",
+      "###W...",
+      "#WW....",
+      "#......",
+      "##W....",
+      ".##S..."
+    ]
+  },
+  {
+    "id": "train_0171",
+    "seed": 171,
+    "larghezza": 9,
+    "altezza": 8,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".......EW",
+      ".....WT#.",
+      ".....###.",
+      ".....T##.",
+      "......#W.",
+      "..######.",
+      ".S#####W."
+    ]
+  },
+  {
+    "id": "train_0172",
+    "seed": 172,
+    "larghezza": 7,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".W.....",
+      "###....",
+      "#TS....",
+      "##.....",
+      "#E.....",
+      "#W....."
+    ]
+  },
+  {
+    "id": "train_0173",
+    "seed": 173,
+    "larghezza": 7,
+    "altezza": 8,
+    "num_muri": 1,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....#E",
+      ".....##",
+      "....###",
+      "...###.",
+      "..###..",
+      "..#T...",
+      "WT#....",
+      "#S#T..."
+    ]
+  },
+  {
+    "id": "train_0174",
+    "seed": 174,
+    "larghezza": 5,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....W",
+      "..EW#",
+      ".W###",
+      "..#.#",
+      "...##",
+      "...SW",
+      "...W.",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0175",
+    "seed": 175,
+    "larghezza": 8,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".T......",
+      "W###....",
+      "W#.SW...",
+      "##......",
+      "E.......",
+      "........"
+    ]
+  },
+  {
+    "id": "train_0176",
+    "seed": 176,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      "S#.EW",
+      ".###W"
+    ]
+  },
+  {
+    "id": "train_0177",
+    "seed": 177,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 4,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "####..",
+      "EWW###",
+      "W...W#",
+      "....S#",
+      "......",
+      "......",
+      "......",
+      "......"
+    ]
+  },
+  {
+    "id": "train_0178",
+    "seed": 178,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      "...WE",
+      ".W..#",
+      ".S#.#",
+      "..###",
+      ".####",
+      ".####"
+    ]
+  },
+  {
+    "id": "train_0179",
+    "seed": 179,
+    "larghezza": 6,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      "......",
+      "..WEW.",
+      "WT##W.",
+      "S##..."
+    ]
+  },
+  {
+    "id": "train_0180",
+    "seed": 180,
+    "larghezza": 6,
+    "altezza": 5,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###...",
+      "###...",
+      "E.#...",
+      "W##...",
+      "S#...."
+    ]
+  },
+  {
+    "id": "train_0181",
+    "seed": 181,
+    "larghezza": 9,
+    "altezza": 10,
+    "num_muri": 5,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".........",
+      ".........",
+      "....WTW..",
+      "T..W#E#..",
+      "S##..#...",
+      "#T####...",
+      "###W.....",
+      "W........",
+      "........."
+    ]
+  },
+  {
+    "id": "train_0182",
+    "seed": 182,
+    "larghezza": 8,
+    "altezza": 7,
+    "num_muri": 2,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "...#..E.",
+      "..#ST##.",
+      ".T######",
+      "..####T.",
+      "...#..W.",
+      "...W...."
+    ]
+  },
+  {
+    "id": "train_0183",
+    "seed": 183,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 0,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".E...",
+      ".##..",
+      "S.#..",
+      "###..",
+      "###.."
+    ]
+  },
+  {
+    "id": "train_0184",
+    "seed": 184,
+    "larghezza": 7,
+    "altezza": 5,
+    "num_muri": 0,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###....",
+      "E.##...",
+      "...#S..",
+      ".......",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0185",
+    "seed": 185,
+    "larghezza": 5,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      "#W...",
+      "#SW..",
+      "#....",
+      "###E."
+    ]
+  },
+  {
+    "id": "train_0186",
+    "seed": 186,
+    "larghezza": 7,
+    "altezza": 10,
+    "num_muri": 5,
+    "num_trappole": 4,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      "WW.....",
+      "#E.....",
+      "#......",
+      "##.T...",
+      "T###T..",
+      "W#W##T.",
+      "...####",
+      "...W##S",
+      "....###"
+    ]
+  },
+  {
+    "id": "train_0187",
+    "seed": 187,
+    "larghezza": 7,
+    "altezza": 8,
+    "num_muri": 1,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...#S#.",
+      "....T##",
+      "...E###",
+      "....###",
+      "....W#.",
+      ".......",
+      ".......",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0188",
+    "seed": 188,
+    "larghezza": 10,
+    "altezza": 6,
+    "num_muri": 6,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#######...",
+      "SWT.#.#...",
+      "W.....##..",
+      ".....W#EW.",
+      ".....W##..",
+      "......W..."
+    ]
+  },
+  {
+    "id": "train_0189",
+    "seed": 189,
+    "larghezza": 8,
+    "altezza": 10,
+    "num_muri": 6,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "........",
+      "........",
+      "..E#....",
+      "...###W.",
+      "....W#T.",
+      "...WT##.",
+      "..W###..",
+      "...W##W.",
+      "..###...",
+      "..S#...."
+    ]
+  },
+  {
+    "id": "train_0190",
+    "seed": 190,
+    "larghezza": 5,
+    "altezza": 6,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...WS",
+      "..###",
+      "..#..",
+      "..##E",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "train_0191",
+    "seed": 191,
+    "larghezza": 9,
+    "altezza": 9,
+    "num_muri": 8,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".........",
+      ".......WS",
+      "....WEW##",
+      "...#####W",
+      ".W###.T##",
+      "...#W###.",
+      "..W####..",
+      ".....W..."
+    ]
+  },
+  {
+    "id": "train_0192",
+    "seed": 192,
+    "larghezza": 7,
+    "altezza": 7,
+    "num_muri": 6,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....WE",
+      ".....W#",
+      "..WS#W#",
+      "..W####",
+      "....##W",
+      ".......",
+      "......."
+    ]
+  },
+  {
+    "id": "train_0193",
+    "seed": 193,
+    "larghezza": 9,
+    "altezza": 8,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "E...S....",
+      "#W.W#....",
+      "##W##....",
+      "T###W...."
+    ]
+  },
+  {
+    "id": "train_0194",
+    "seed": 194,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......W#.",
+      "..#...#E#",
+      ".#S#T.###",
+      ".W#######",
+      "...##.###"
+    ]
+  },
+  {
+    "id": "train_0195",
+    "seed": 195,
+    "larghezza": 9,
+    "altezza": 8,
+    "num_muri": 1,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......##E",
+      ".....####",
+      "...W###T.",
+      "...S##...",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ]
+  },
+  {
+    "id": "train_0196",
+    "seed": 196,
+    "larghezza": 10,
+    "altezza": 9,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..........",
+      "W#........",
+      "##E.......",
+      "##........",
+      "##........",
+      "W##.......",
+      "..#S......",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "train_0197",
+    "seed": 197,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".WS#W....",
+      "...#.....",
+      "..W#.....",
+      "..####...",
+      "...#.##E."
+    ]
+  },
+  {
+    "id": "train_0198",
+    "seed": 198,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 6,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...TW",
+      "..#S#",
+      "...W#",
+      "..W##",
+      "..##T",
+      "W###.",
+      "###W.",
+      "##W..",
+      "#E..."
+    ]
+  },
+  {
+    "id": "train_0199",
+    "seed": 199,
+    "larghezza": 7,
+    "altezza": 10,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...T###",
+      ".W###.#",
+      "W###W##",
+      ".#..S#.",
+      "###....",
+      ".E.....",
+      ".......",
+      ".......",
+      ".......",
+      "......."
+    ]
+  }
+]

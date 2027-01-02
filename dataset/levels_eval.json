@@ -1,0 +1,913 @@
+[
+  {
+    "id": "eval_0000",
+    "seed": 20000,
+    "larghezza": 8,
+    "altezza": 7,
+    "num_muri": 5,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......W.",
+      "......S.",
+      ".....W#.",
+      "......##",
+      "...#####",
+      ".W#E####",
+      "...W.W#T"
+    ]
+  },
+  {
+    "id": "eval_0001",
+    "seed": 20001,
+    "larghezza": 7,
+    "altezza": 7,
+    "num_muri": 5,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      ".....WW",
+      "...W###",
+      "....SW#",
+      "....T##",
+      "..W###.",
+      ".E##..."
+    ]
+  },
+  {
+    "id": "eval_0002",
+    "seed": 20002,
+    "larghezza": 7,
+    "altezza": 9,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      "...W...",
+      "...E..T",
+      "...####",
+      "S#W...#",
+      ".##.###",
+      ".W#####",
+      "....#.W",
+      "......."
+    ]
+  },
+  {
+    "id": "eval_0003",
+    "seed": 20003,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "####E",
+      "S...#",
+      "....W",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "eval_0004",
+    "seed": 20004,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".####",
+      "#S###",
+      "W#W.E",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "eval_0005",
+    "seed": 20005,
+    "larghezza": 10,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".T###.....",
+      "..#T#.....",
+      "..####W...",
+      ".W#.###E..",
+      "W##S.W...."
+    ]
+  },
+  {
+    "id": "eval_0006",
+    "seed": 20006,
+    "larghezza": 5,
+    "altezza": 10,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      ".....",
+      ".....",
+      ".....",
+      "W..W.",
+      "#####",
+      "#..##",
+      "#S.TE"
+    ]
+  },
+  {
+    "id": "eval_0007",
+    "seed": 20007,
+    "larghezza": 6,
+    "altezza": 5,
+    "num_muri": 5,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..T.WW",
+      "###T#S",
+      "#####W",
+      "#.W.W.",
+      "E#...."
+    ]
+  },
+  {
+    "id": "eval_0008",
+    "seed": 20008,
+    "larghezza": 8,
+    "altezza": 10,
+    "num_muri": 8,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "WTS#....",
+      ".W##W...",
+      "####W...",
+      "###.....",
+      "##W.....",
+      "#.......",
+      "##......",
+      "###EW...",
+      ".###....",
+      ".WW....."
+    ]
+  },
+  {
+    "id": "eval_0009",
+    "seed": 20009,
+    "larghezza": 7,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      ".....E#",
+      ".....##",
+      "..W...#",
+      "..#####",
+      ".WS.W.."
+    ]
+  },
+  {
+    "id": "eval_0010",
+    "seed": 20010,
+    "larghezza": 10,
+    "altezza": 7,
+    "num_muri": 4,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......##S",
+      ".......W#.",
+      "........##",
+      ".......W.#",
+      ".......EW#",
+      ".......###",
+      ".......W.."
+    ]
+  },
+  {
+    "id": "eval_0011",
+    "seed": 20011,
+    "larghezza": 5,
+    "altezza": 5,
+    "num_muri": 1,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "W####",
+      "..ST#",
+      "....#",
+      "...E#",
+      "....."
+    ]
+  },
+  {
+    "id": "eval_0012",
+    "seed": 20012,
+    "larghezza": 6,
+    "altezza": 7,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....W.",
+      "....#.",
+      "...E##",
+      "...W##",
+      "..W.T#",
+      "..S#W#",
+      "...###"
+    ]
+  },
+  {
+    "id": "eval_0013",
+    "seed": 20013,
+    "larghezza": 10,
+    "altezza": 6,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....W#####",
+      "....##T.W#",
+      ".....E...#",
+      ".........S",
+      ".........W",
+      ".........."
+    ]
+  },
+  {
+    "id": "eval_0014",
+    "seed": 20014,
+    "larghezza": 10,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "WS........",
+      ".##.......",
+      ".W#.#.....",
+      ".#######E.",
+      "..T.###WW."
+    ]
+  },
+  {
+    "id": "eval_0015",
+    "seed": 20015,
+    "larghezza": 7,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "...#WS.",
+      "..#ET#W",
+      "..#####",
+      ".W#####",
+      "...T###"
+    ]
+  },
+  {
+    "id": "eval_0016",
+    "seed": 20016,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....W####",
+      "....WE###",
+      "......ST#",
+      "......###",
+      "........."
+    ]
+  },
+  {
+    "id": "eval_0017",
+    "seed": 20017,
+    "larghezza": 9,
+    "altezza": 7,
+    "num_muri": 1,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".#T......",
+      "###S.....",
+      "###W.....",
+      "###E#....",
+      ".T##.....",
+      "........."
+    ]
+  },
+  {
+    "id": "eval_0018",
+    "seed": 20018,
+    "larghezza": 9,
+    "altezza": 10,
+    "num_muri": 2,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....W.###",
+      "....#####",
+      "...E##TW#",
+      "....#T#S#",
+      ".......#.",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ]
+  },
+  {
+    "id": "eval_0019",
+    "seed": 20019,
+    "larghezza": 7,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      "......E",
+      "W.TW..#",
+      "S####W#",
+      "..#####"
+    ]
+  },
+  {
+    "id": "eval_0020",
+    "seed": 20020,
+    "larghezza": 8,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".W#..###",
+      "W#####.#",
+      "###W..E#",
+      "##S#...W",
+      ".##.....",
+      "..W.....",
+      "........",
+      "........"
+    ]
+  },
+  {
+    "id": "eval_0021",
+    "seed": 20021,
+    "larghezza": 6,
+    "altezza": 7,
+    "num_muri": 1,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "......",
+      ".S....",
+      ".#....",
+      "##....",
+      "#T....",
+      "#.#W..",
+      "##ET.."
+    ]
+  },
+  {
+    "id": "eval_0022",
+    "seed": 20022,
+    "larghezza": 6,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..W#E#",
+      "...TW#",
+      "..####",
+      "W###..",
+      "..#...",
+      ".####.",
+      "..W.S.",
+      "....W."
+    ]
+  },
+  {
+    "id": "eval_0023",
+    "seed": 20023,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#####",
+      "##.#S",
+      "#...#",
+      "#W..W",
+      "#....",
+      "E....",
+      "W....",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "eval_0024",
+    "seed": 20024,
+    "larghezza": 10,
+    "altezza": 5,
+    "num_muri": 1,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....####.",
+      "....#S###.",
+      "....W#.###",
+      ".........#",
+      ".........E"
+    ]
+  },
+  {
+    "id": "eval_0025",
+    "seed": 20025,
+    "larghezza": 7,
+    "altezza": 9,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      ".......",
+      "......S",
+      ".....W#",
+      ".....W#",
+      ".....W#",
+      ".....##",
+      "....###",
+      "..E##TW"
+    ]
+  },
+  {
+    "id": "eval_0026",
+    "seed": 20026,
+    "larghezza": 10,
+    "altezza": 5,
+    "num_muri": 3,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....#E.#S",
+      "...W##W###",
+      "....#####.",
+      "...####...",
+      "...W#....."
+    ]
+  },
+  {
+    "id": "eval_0027",
+    "seed": 20027,
+    "larghezza": 10,
+    "altezza": 6,
+    "num_muri": 5,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....####..",
+      "...######.",
+      "...WE####W",
+      "....#W.TSW",
+      ".......W..",
+      ".........."
+    ]
+  },
+  {
+    "id": "eval_0028",
+    "seed": 20028,
+    "larghezza": 6,
+    "altezza": 7,
+    "num_muri": 6,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".WEW..",
+      "..#...",
+      "####W.",
+      "#W#...",
+      "#####.",
+      ".W.#S#",
+      "...W#."
+    ]
+  },
+  {
+    "id": "eval_0029",
+    "seed": 20029,
+    "larghezza": 5,
+    "altezza": 9,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      "...#W",
+      ".####",
+      "#ST##",
+      "W#.##",
+      "...W#",
+      "...E#"
+    ]
+  },
+  {
+    "id": "eval_0030",
+    "seed": 20030,
+    "larghezza": 10,
+    "altezza": 10,
+    "num_muri": 8,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".###W####W",
+      "##.######.",
+      "E#..WW####",
+      "TW..WS###W",
+      ".....W##..",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "eval_0031",
+    "seed": 20031,
+    "larghezza": 9,
+    "altezza": 5,
+    "num_muri": 6,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#W.......",
+      "E#W.W....",
+      "##.###W..",
+      ".#W#.#...",
+      "####.SW.."
+    ]
+  },
+  {
+    "id": "eval_0032",
+    "seed": 20032,
+    "larghezza": 9,
+    "altezza": 9,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".........",
+      ".........",
+      "E#.......",
+      "##T......",
+      "W##......",
+      ".###.....",
+      "..##.SW..",
+      "...###..."
+    ]
+  },
+  {
+    "id": "eval_0033",
+    "seed": 20033,
+    "larghezza": 10,
+    "altezza": 8,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..........",
+      ".....E....",
+      ".....##WS.",
+      ".....W#.##",
+      "......####",
+      ".......###",
+      "........T.",
+      ".........."
+    ]
+  },
+  {
+    "id": "eval_0034",
+    "seed": 20034,
+    "larghezza": 7,
+    "altezza": 5,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..W####",
+      "..#EW##",
+      "...T###",
+      "...####",
+      "..#S##."
+    ]
+  },
+  {
+    "id": "eval_0035",
+    "seed": 20035,
+    "larghezza": 10,
+    "altezza": 9,
+    "num_muri": 6,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....#####W",
+      "...TE##W#.",
+      "....###.##",
+      "....W..W##",
+      "........##",
+      ".......S##",
+      ".......W#.",
+      "........W.",
+      ".........."
+    ]
+  },
+  {
+    "id": "eval_0036",
+    "seed": 20036,
+    "larghezza": 8,
+    "altezza": 5,
+    "num_muri": 4,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "#####W..",
+      "#.T#ET..",
+      "##W#T...",
+      "###WW...",
+      "##S....."
+    ]
+  },
+  {
+    "id": "eval_0037",
+    "seed": 20037,
+    "larghezza": 5,
+    "altezza": 10,
+    "num_muri": 3,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      ".E...",
+      "##W..",
+      "#....",
+      "#TW..",
+      "#....",
+      "###..",
+      "##SW."
+    ]
+  },
+  {
+    "id": "eval_0038",
+    "seed": 20038,
+    "larghezza": 7,
+    "altezza": 6,
+    "num_muri": 2,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......",
+      "W###...",
+      "####...",
+      "S###...",
+      "W###...",
+      "E##...."
+    ]
+  },
+  {
+    "id": "eval_0039",
+    "seed": 20039,
+    "larghezza": 8,
+    "altezza": 8,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....###",
+      "....##W#",
+      "....##TE",
+      "....S..#",
+      "....W...",
+      "........",
+      "........",
+      "........"
+    ]
+  },
+  {
+    "id": "eval_0040",
+    "seed": 20040,
+    "larghezza": 8,
+    "altezza": 10,
+    "num_muri": 4,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "....W...",
+      "....#...",
+      "..W#E#W.",
+      "..###...",
+      "W###....",
+      ".###....",
+      ".##.....",
+      "##......",
+      "S.......",
+      "........"
+    ]
+  },
+  {
+    "id": "eval_0041",
+    "seed": 20041,
+    "larghezza": 10,
+    "altezza": 9,
+    "num_muri": 4,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      ".S.......#",
+      "##.....W#E",
+      "###..WT###",
+      "#T#W#####W",
+      "######T..."
+    ]
+  },
+  {
+    "id": "eval_0042",
+    "seed": 20042,
+    "larghezza": 5,
+    "altezza": 10,
+    "num_muri": 2,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      ".....",
+      ".....",
+      "#T...",
+      "S##..",
+      "###..",
+      "..##W",
+      "...##",
+      "..E.#",
+      ".W###"
+    ]
+  },
+  {
+    "id": "eval_0043",
+    "seed": 20043,
+    "larghezza": 5,
+    "altezza": 6,
+    "num_muri": 5,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      "....W",
+      ".WS##",
+      "..W##",
+      ".WET#",
+      ".W###"
+    ]
+  },
+  {
+    "id": "eval_0044",
+    "seed": 20044,
+    "larghezza": 10,
+    "altezza": 5,
+    "num_muri": 0,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "##ET......",
+      "#.#T......",
+      "##S##.....",
+      "#..##.....",
+      "######...."
+    ]
+  },
+  {
+    "id": "eval_0045",
+    "seed": 20045,
+    "larghezza": 5,
+    "altezza": 6,
+    "num_muri": 4,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".....",
+      "..#W.",
+      ".#S#W",
+      "W####",
+      "#E###",
+      "W####"
+    ]
+  },
+  {
+    "id": "eval_0046",
+    "seed": 20046,
+    "larghezza": 5,
+    "altezza": 10,
+    "num_muri": 4,
+    "num_trappole": 3,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".WS##",
+      "..#W#",
+      ".WTT#",
+      ".####",
+      ".##TW",
+      ".#E#.",
+      "..#..",
+      ".....",
+      ".....",
+      "....."
+    ]
+  },
+  {
+    "id": "eval_0047",
+    "seed": 20047,
+    "larghezza": 10,
+    "altezza": 9,
+    "num_muri": 1,
+    "num_trappole": 2,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".......###",
+      ".......###",
+      "......TST#",
+      "......W###",
+      "........##",
+      "........E.",
+      "..........",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "eval_0048",
+    "seed": 20048,
+    "larghezza": 10,
+    "altezza": 9,
+    "num_muri": 4,
+    "num_trappole": 1,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      "###T####..",
+      "#########W",
+      "#E#.W.W#S#",
+      "##W.....#.",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      ".........."
+    ]
+  },
+  {
+    "id": "eval_0049",
+    "seed": 20049,
+    "larghezza": 9,
+    "altezza": 8,
+    "num_muri": 5,
+    "num_trappole": 0,
+    "massa_iniziale": 1.0,
+    "mappa": [
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "..WWW#...",
+      ".W#####..",
+      ".E#.W##S."
+    ]
+  }
+]

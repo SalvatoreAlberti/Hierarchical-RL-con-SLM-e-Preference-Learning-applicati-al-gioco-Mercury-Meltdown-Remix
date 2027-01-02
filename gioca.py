@@ -18,7 +18,13 @@ def salva_replay(mappa, passi, esito):
     print(esito, "- salvata in", nome)
 
 
-env = MercurioEnv(mappa=genera_livello(10), render_mode="human")
+#è per testare i livelli generati che si trovano nella cartella dataset 
+with open("dataset/levels_train.json", encoding="utf-8") as file:
+    livelli = json.load(file)
+
+mappa = livelli[0]["mappa"]
+
+env = MercurioEnv(mappa=mappa, render_mode="human")
 obs, info = env.reset()
 env.render()
 passi = []
