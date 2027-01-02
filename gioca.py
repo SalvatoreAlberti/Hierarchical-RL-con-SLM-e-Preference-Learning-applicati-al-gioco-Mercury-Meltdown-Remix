@@ -1,10 +1,26 @@
+import json
+import os
+from datetime import datetime
+
 import pygame
 
 from gioco import MercurioEnv
+from livelli import LIVELLO_GRANDE
 
-env = MercurioEnv(render_mode="human")
+
+def salva_replay(mappa, passi, esito):
+    os.makedirs("replay", exist_ok=True)
+    nome = datetime.now().strftime("replay/%Y-%m-%d_%H-%M-%S.json")
+    dati = {"esito": esito, "mappa": mappa, "passi": passi}
+    with open(nome, "w") as file:
+        json.dump(dati, file, indent=2)
+    print(esito, "- salvata in", nome)
+
+
+env = MercurioEnv(mappa=LIVELLO_GRANDE, render_mode="human")
 obs, info = env.reset()
 env.render()
+passi = []
 
 aperto = True
 while aperto:
@@ -25,15 +41,24 @@ while aperto:
 
     obs, reward, finita, troncata, info = env.step(mossa)
     env.render()
+    passi.append({
+        "azione": mossa,
+        "posizione": obs["posizione"].tolist(),
+        "velocita": obs["velocita"].tolist(),
+        "massa": round(env.massa, 2),
+        "ricompensa": reward,
+    })
 
     if finita or troncata:
         if reward == 1:
-            print("Hai vinto! Massa rimasta:", round(env.massa, 1))
+            esito = "vinta"
         elif troncata:
-            print("Tempo scaduto")
+            esito = "tempo scaduto"
         else:
-            print("Hai perso")
+            esito = "persa"
+        salva_replay(env.mappa, passi, esito)
         pygame.time.wait(800)
         obs, info = env.reset()
+        passi = []
 
 env.close()

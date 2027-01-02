@@ -1,6 +1,7 @@
 import numpy as np
 
-from gioco import MercurioEnv
+from gioco import CANALI, LATO_MAX, MercurioEnv
+from livelli import LIVELLO_GRANDE
 
 
 def crea_gioco(x, y):
@@ -52,3 +53,24 @@ def test_tempo_scaduto():
         obs, reward, terminated, truncated, info = env.step(4)
     assert truncated
     assert not terminated
+
+
+def test_partenza_letta_dalla_mappa():
+    env = MercurioEnv(mappa=["E##", "..S"])
+    env.reset()
+    assert env.posizione.tolist() == [2.5, 1.5]
+
+
+def test_griglie():
+    env = MercurioEnv()
+    obs, info = env.reset()
+    trappole = obs["griglie"][CANALI.index("T")]
+    assert trappole.sum() == 1
+    assert trappole[1, 3] == 1
+
+
+def test_griglie_stessa_misura_con_mappe_diverse():
+    obs_base, info = MercurioEnv().reset()
+    obs_grande, info = MercurioEnv(mappa=LIVELLO_GRANDE).reset()
+    assert obs_base["griglie"].shape == (len(CANALI), LATO_MAX, LATO_MAX)
+    assert obs_base["griglie"].shape == obs_grande["griglie"].shape

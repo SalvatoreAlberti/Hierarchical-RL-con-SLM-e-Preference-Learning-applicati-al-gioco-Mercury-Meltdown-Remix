@@ -4,38 +4,61 @@ import pygame
 from gymnasium import spaces
 
 
+MAPPA_BASE = [
+    "S##W.",
+    "..#T.",
+    "W.##.",
+    "...#.",
+    "...#E",
+]
+
+LATO_MAX = 10
+CANALI = [".", "W", "T", "E"]
+
+
 class MercurioEnv(gym.Env):
 
     metadata = {"render_modes": ["human"], "render_fps": 20}
 
-    def __init__(self, render_mode=None):
+    def __init__(self, mappa=None, render_mode=None):
         self.render_mode = render_mode
         self.finestra = None
-        self.mappa = [
-            "###W.",
-            "..#T.",
-            "W.##.",
-            "...#.",
-            "...#E",
-        ]
+        self.mappa = mappa if mappa is not None else MAPPA_BASE
         self.action_space = spaces.Discrete(5)
         self.observation_space = spaces.Dict({
-            "posizione": spaces.Box(-1, 6, shape=(2,), dtype=np.float32),
+            "posizione": spaces.Box(-1, LATO_MAX + 1, shape=(2,), dtype=np.float32),
             "velocita": spaces.Box(-1, 1, shape=(2,), dtype=np.float32),
             "massa": spaces.Box(0, 1, shape=(1,), dtype=np.float32),
+            "griglie": spaces.Box(0, 1, shape=(len(CANALI), LATO_MAX, LATO_MAX), dtype=np.float32),
         })
-
 
     def _get_obs(self):
         return {
             "posizione": self.posizione.copy(),
             "velocita": self.velocita.copy(),
             "massa": np.array([self.massa], dtype=np.float32),
+            "griglie": self.crea_griglie(),
         }
+
+    def crea_griglie(self):
+        griglie = np.zeros((len(CANALI), LATO_MAX, LATO_MAX), dtype=np.float32)
+        for riga in range(LATO_MAX):
+            for colonna in range(LATO_MAX):
+                cella = self.tipo_cella(colonna, riga)
+                if cella in CANALI:
+                    griglie[CANALI.index(cella), riga, colonna] = 1
+        return griglie
+
+    def trova_partenza(self):
+        for riga in range(len(self.mappa)):
+            for colonna in range(len(self.mappa[0])):
+                if self.mappa[riga][colonna] == "S":
+                    return [colonna + 0.5, riga + 0.5]
+        raise ValueError("Nella mappa manca la partenza S")
 
     def reset(self, seed=None, options=None):
         super().reset(seed=seed)
-        self.posizione = np.array([0.5, 0.5], dtype=np.float32)
+        self.posizione = np.array(self.trova_partenza(), dtype=np.float32)
         self.velocita = np.array([0, 0], dtype=np.float32)
         self.massa = 1.0
         self.passi = 0
@@ -81,13 +104,17 @@ class MercurioEnv(gym.Env):
         truncated = self.passi >= 200 and not terminated
         return self._get_obs(), reward, terminated, truncated, {}
 
+    def calcola_zoom(self):
+        return 5 / max(len(self.mappa), len(self.mappa[0]), 5)
+
     def proietta(self, x, y, altezza):
         dx = x - len(self.mappa[0]) / 2
         dy = y - len(self.mappa) / 2
         altezza = altezza - 0.18 * (self.inclinazione[0] * dx + self.inclinazione[1] * dy)
-        scala = 100 * (1 + 0.06 * dy)
+        zoom = self.calcola_zoom()
+        scala = 100 * zoom * (1 + 0.06 * zoom * dy)
         schermo_x = 350 + dx * scala
-        schermo_y = 290 + dy * 70 - altezza * 80
+        schermo_y = 290 + (dy * 70 - altezza * 80) * zoom
         return (int(schermo_x), int(schermo_y))
 
     def disegna_blocco(self, colonna, riga, altezza, colore):
@@ -119,7 +146,7 @@ class MercurioEnv(gym.Env):
 
     def disegna_goccia(self):
         x, y = self.proietta(self.posizione[0], self.posizione[1], 0)
-        raggio = int(28 * self.massa)
+        raggio = int(28 * self.massa * self.calcola_zoom())
         ombra = (x - raggio, y - raggio // 3, raggio * 2, raggio)
         pygame.draw.ellipse(self.finestra, (25, 30, 45), ombra)
         centro_y = y - int(raggio * 0.7)
@@ -139,6 +166,7 @@ class MercurioEnv(gym.Env):
 
         colori = {
             "#": (90, 120, 165),
+            "S": (90, 120, 165),
             "W": (175, 130, 85),
             "T": (205, 65, 65),
             "E": (70, 190, 110),
