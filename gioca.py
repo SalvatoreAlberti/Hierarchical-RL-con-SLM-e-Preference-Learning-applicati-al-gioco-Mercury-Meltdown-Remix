@@ -1,6 +1,7 @@
 import json
 import os
 from datetime import datetime
+from generatore import genera_livello
 
 import pygame
 
@@ -17,7 +18,7 @@ def salva_replay(mappa, passi, esito):
     print(esito, "- salvata in", nome)
 
 
-env = MercurioEnv(mappa=LIVELLO_GRANDE, render_mode="human")
+env = MercurioEnv(mappa=genera_livello(10), render_mode="human")
 obs, info = env.reset()
 env.render()
 passi = []

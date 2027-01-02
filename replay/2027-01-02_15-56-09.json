@@ -1,0 +1,363 @@
+{
+  "esito": "vinta",
+  "mappa": [
+    "..#..",
+    ".#S#.",
+    ".##..",
+    ".#E..",
+    "....."
+  ],
+  "passi": [
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        1.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 1,
+      "posizione": [
+        2.5,
+        1.5449999570846558
+      ],
+      "velocita": [
+        0.0,
+        0.044999998062849045
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 1,
+      "posizione": [
+        2.5,
+        1.6304999589920044
+      ],
+      "velocita": [
+        0.0,
+        0.08549999445676804
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 1,
+      "posizione": [
+        2.5,
+        1.7524499893188477
+      ],
+      "velocita": [
+        0.0,
+        0.12194999307394028
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 1,
+      "posizione": [
+        2.5,
+        1.9072049856185913
+      ],
+      "velocita": [
+        0.0,
+        0.15475499629974365
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 1,
+      "posizione": [
+        2.5,
+        2.091484546661377
+      ],
+      "velocita": [
+        0.0,
+        0.18427948653697968
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 1,
+      "posizione": [
+        2.5,
+        2.3023359775543213
+      ],
+      "velocita": [
+        0.0,
+        0.2108515352010727
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        2.4921023845672607
+      ],
+      "velocita": [
+        0.0,
+        0.18976637721061707
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        2.6628921031951904
+      ],
+      "velocita": [
+        0.0,
+        0.17078973352909088
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        2.816602945327759
+      ],
+      "velocita": [
+        0.0,
+        0.1537107527256012
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        2.9549427032470703
+      ],
+      "velocita": [
+        0.0,
+        0.13833966851234436
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        2.5,
+        3.0794484615325928
+      ],
+      "velocita": [
+        0.0,
+        0.12450569868087769
+      ],
+      "massa": 1.0,
+      "ricompensa": 1
+    }
+  ]
+}

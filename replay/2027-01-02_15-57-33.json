@@ -1,0 +1,142 @@
+{
+  "esito": "persa",
+  "mappa": [
+    ".........",
+    ".....#...",
+    "..E.####.",
+    "..##.#.#.",
+    ".#####.S."
+  ],
+  "passi": [
+    {
+      "azione": 4,
+      "posizione": [
+        7.5,
+        4.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        7.5,
+        4.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        7.5,
+        4.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        7.5,
+        4.5
+      ],
+      "velocita": [
+        0.0,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 2,
+      "posizione": [
+        7.454999923706055,
+        4.5
+      ],
+      "velocita": [
+        -0.044999998062849045,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 2,
+      "posizione": [
+        7.369500160217285,
+        4.5
+      ],
+      "velocita": [
+        -0.08549999445676804,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 2,
+      "posizione": [
+        7.247550010681152,
+        4.5
+      ],
+      "velocita": [
+        -0.12194999307394028,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        7.1377949714660645,
+        4.5
+      ],
+      "velocita": [
+        -0.10975499451160431,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 4,
+      "posizione": [
+        7.039015293121338,
+        4.5
+      ],
+      "velocita": [
+        -0.09877949208021164,
+        0.0
+      ],
+      "massa": 1.0,
+      "ricompensa": 0
+    },
+    {
+      "azione": 0,
+      "posizione": [
+        6.950113773345947,
+        4.454999923706055
+      ],
+      "velocita": [
+        -0.08890154212713242,
+        -0.044999998062849045
+      ],
+      "massa": 1.0,
+      "ricompensa": -1
+    }
+  ]
+}
